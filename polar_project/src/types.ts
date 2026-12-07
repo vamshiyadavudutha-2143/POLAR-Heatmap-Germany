@@ -1,0 +1,1 @@
+export type DatasetId = "hospitals" | "universities" | "ev-charging"; export interface HeatmapSettings { enabled:boolean; dataset:DatasetId; lowThreshold:number; highThreshold:number; radius:number; blur:number; }
